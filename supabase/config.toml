@@ -1,0 +1,4 @@
+project_id = "vwawyanuxskizeyenlij"
+
+[functions.translate-recipes]
+verify_jwt = false

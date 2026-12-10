@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">chef-handbook</string>
+    <string name="title_activity_main">chef-handbook</string>
+    <string name="package_name">app.adriano.br</string>
+    <string name="custom_url_scheme">app.adriano.br</string>
+</resources>
